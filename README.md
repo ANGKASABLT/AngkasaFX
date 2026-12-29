@@ -1,0 +1,2 @@
+# AngkasaFX
+bantuan analisa trading
